@@ -55,7 +55,9 @@ The Jetson and the original CM-530 microcontroller are powered by the same batte
 you need a Y power cable that connects the two to the battery.
 * Remove the original battery from the humanoid and cut the two pin connector off
 from the battery. Cut close to the battery so that you have wire to work with later.
+```
 NOTE: Be careful not to short circuit the two exposed ends.
+```
 * Measure the amount of wire you will need to reach the Orbitty board from the battery.
 Make sure there is enough slack to attack the two pin connector for the CM-530. Cut
 the Length you need.
