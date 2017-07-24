@@ -1,4 +1,4 @@
-If you are using the **USB2AX**, you will need to reconfigure the Linux kernel to enable USB Modem Support. We followed this simple tutorial from JetsonHacks to reconfigure the kernel. **IMPORTANT: before executing ./makeKernel.h execute the command below.**
+If you are using the **USB2AX**, you will need to reconfigure the Linux kernel to enable USB Modem Support. We followed [this simple tutorial](http://www.jetsonhacks.com/2017/03/25/build-kernel-and-modules-nvidia-jetson-tx2/) from JetsonHacks to reconfigure the kernel. **IMPORTANT: before executing ./makeKernel.h execute the command below.**
 
     sudo sed -i 's/.*CONFIG_USB_ACM.*/CONFIG_USB_ACM=y/' /usr/src/kernel/kernel-4.4/.config
 
