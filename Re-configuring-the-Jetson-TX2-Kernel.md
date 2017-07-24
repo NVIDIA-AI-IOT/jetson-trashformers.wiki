@@ -7,3 +7,10 @@ After following the tutorial and rebooting the Jetson plug in the USB2AX and typ
     dmesg | grep acm 
 
 You should receive an output like this
+
+    nvidia@tegra-ubuntu:~ $ dmesg | grep acm
+    [   38.506490] cdc_acm 1-1:1.0: ttyACM0: USB ACM device
+    [   38.506689] usbcore: registered new interface driver cdc_acm
+    [   38.506690] cdc_acm: USB Abstract Control Model driver for USB modems and ISDN adapters
+
+    
