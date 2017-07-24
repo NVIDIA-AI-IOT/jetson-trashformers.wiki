@@ -38,12 +38,10 @@ the humanoid where the head used to be.
 * Screw the 15 mm standoffs into the predrilled holes
 on the top of the robot.
 
-    NOTE: Check to see if the Orbitty carrier
-
-board fits with the standoffs. If one of the
-standoffs interferes with the GPIO pins, then
-remove it.
+    NOTE: Check to see if the Orbitty carrier board fits with the standoffs. If one of the
+standoffs interferes with the GPIO pins, then remove it.
     NOTE: The back standoffs will not fit the holes correctly; this is OK.
+
 * Place the Orbitty on top of the robot with the ethernet port down and the two front
 holes aligned.
 * Use the 7 mm standoffs to attach the orbitty to the robot. If the 15 mm standoffs do
