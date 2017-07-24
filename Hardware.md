@@ -31,13 +31,13 @@ been fully tested with the Nvidia​®​ provided example code.
 **Mounting the Jetson™ and the Camera**
 * Remove the “head” that comes default with the
 robot.
-○ This component is not necessary as it only
+* This component is not necessary as it only
 houses an led.
 * Ue large zip-ties to mount the camera onto the top of
 the humanoid where the head used to be.
 * Screw the 15 mm standoffs into the predrilled holes
 on the top of the robot.
-○ NOTE: Check to see if the Orbitty carrier
+    ○ NOTE: Check to see if the Orbitty carrier
 board fits with the standoffs. If one of the
 standoffs interferes with the GPIO pins, then
 remove it.
