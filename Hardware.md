@@ -37,7 +37,9 @@ houses an led.
 the humanoid where the head used to be.
 * Screw the 15 mm standoffs into the predrilled holes
 on the top of the robot.
+
     NOTE: Check to see if the Orbitty carrier
+
 board fits with the standoffs. If one of the
 standoffs interferes with the GPIO pins, then
 remove it.
