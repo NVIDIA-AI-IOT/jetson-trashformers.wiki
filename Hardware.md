@@ -1,7 +1,3 @@
-# Trashformer Robot
-
-## Hardware Assembly Guide
-
 The Trashformer is a small humanoid robot that is designed to patrol indoor environments
 and autonomously detect and pickup trash from the floor. This guide walks through the steps
 to deploy all of the necessary hardware onto the robot. NOTE: Substitute parts have not
