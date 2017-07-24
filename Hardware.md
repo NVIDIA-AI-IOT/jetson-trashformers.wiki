@@ -27,6 +27,7 @@ been fully tested with the Nvidia​®​ provided example code.
 
 ● Begin by assembling the Bioloid GP — follow the instructions provided by Robotis.
 ● Remove the back clamp of the Logitech C270 as it will not be needed.
+
 **Mounting the Jetson™ and the Camera**
 ● Remove the “head” that comes default with the
 robot.
@@ -45,13 +46,8 @@ remove it.
 holes aligned.
 ● Use the 7 mm standoffs to attach the orbitty to the robot. If the 15 mm standoffs do
 not align, then use nuts to attach the 7 mm standoffs.
-
-
-# Trashformer Robot
-
-## Hardware Assembly Guide
-
 ● Attach the TX2 module to the Orbitty and screw it into the 7 mm standoffs.
+
 **Creating a Power Cable**
 The Jetson and the original CM-530 microcontroller are powered by the same battery, so
 you need a Y power cable that connects the two to the battery.
