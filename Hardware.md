@@ -15,6 +15,7 @@ been fully tested with the Nvidia​®​ provided example code.
 ● 2200 mAh Lithium-Polymer Battery (3 Cell 11.1 V) (20C minimum) (XT60 connector)
 ● Female XT60 Connector
 ● RP-SMA Antennas (x2) — Small recommended
+● RP-SMA to I-PEX Cable (wifi)
 ● 18 AWG Wire
 ● 15 mm standoffs (x4)
 ● 7 mm standoffs (x4)
