@@ -6,7 +6,7 @@ been fully tested with the Nvidia​®​ provided example code.
 ## Prerequisites
 
 ```
-● BIOLOID GP Humanoid (SKU: 901-0026-310) — Assembly Guide ​Here​ (July 2017)
+● BIOLOID GP Humanoid (SKU: 901-0026-310) — Assembly Guide [Here](http://www.robotis.com/download/doc/BIO_GP_Humanoid_ASM_EN.pdf) (July 2017)
 ● Nvidia® Jetson™ TX2 module (SKU: 900-83310-0001-000)
 ○ Substitute with Nvidia® Jetson™ TX1 (SKU: 900-82180-0001-000)
 ● Connect Tech Orbitty Carrier Board (SKU: ASG003)
