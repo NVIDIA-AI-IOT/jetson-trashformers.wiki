@@ -28,6 +28,7 @@ been fully tested with the Nvidia​®​ provided example code.
 * Begin by assembling the Bioloid GP — follow the instructions provided by Robotis.
 * Remove the back clamp of the Logitech C270 as it will not be needed.
 
+![camera](https://raw.githubusercontent.com/NVIDIA-Jetson/jetson-trashformers/f705468fdcb30a1e0e0d6dbb293f6536f237f945/images/hardware1.jpg)
 
 **Mounting the Jetson™ and the Camera**
 * Remove the “head” that comes default with the
