@@ -6,12 +6,12 @@ been fully tested with the Nvidia​®​ provided example code.
 ## Prerequisites
 
 ```
-* BIOLOID GP Humanoid (SKU: 901-0026-310) — Assembly Guide Below
+● BIOLOID GP Humanoid (SKU: 901-0026-310) — Assembly Guide Below
 ● Nvidia® Jetson™ TX2 module (SKU: 900-83310-0001-000)
-○ Substitute with Nvidia® Jetson™ TX1 (SKU: 900-82180-0001-000)
+    ○ Substitute with Nvidia® Jetson™ TX1 (SKU: 900-82180-0001-000)
 ● Connect Tech Orbitty Carrier Board (SKU: ASG003)
 ● Logitech C270 USB Webcam (SKU: 960-000694)
-○ Many Substitutes — Any USB camera with support for OpenCV and Linux
+    ○ Many Substitutes — Any USB camera with support for OpenCV and Linux
 ● 2200 mAh Lithium-Polymer Battery (3 Cell 11.1 V) (20C minimum) (XT60 connector)
 ● Female XT60 Connector
 ● RP-SMA Antennas (x2) — Small recommended
