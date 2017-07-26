@@ -1,7 +1,7 @@
 ## JetPack Setup
 
 ```
-NOTE: Ubuntu 16.04 LTS recommended on for host computer
+NOTE: Ubuntu 16.04 LTS recommended on the host computer
 ```
 * Download the latest version of Nvidia JetPack (Jetson SDK) [here](https://developer.nvidia.com/embedded/jetpack)
     * If needed, make a Nvidia developer account
