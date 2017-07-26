@@ -22,6 +22,8 @@ bash ./JetPack-L4T-XX-linux-x64.run
 ```
 Do NOT finish flashing the target Jetson™ 
 ```
+
+## Connect Tech Support Package Setup
 * Go this [this link](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/) and download the L4T support package from Connect Tech
 * Copy the CTI-L4T-V###.tgz package into <JetPack_install_dir>/64_TX2/Linux_for_Tegra_tx2/
 
@@ -41,7 +43,9 @@ cd ./CTI-L4T
 sudo ./install.sh
 ```
 
-* Boot the Jetson into recovery mode by holding down the Force Recovery button on the Orbitty board and then pressing either power or reset
+
+## Flashing the Jetson™
+* Boot the Jetson™ into recovery mode by holding down the Force Recovery button on the Orbitty board and then pressing either power or reset
     * You can check the status by typing **lsusb** in terminal and checking for a Nvidia device
 * Flash from the <JetPack_install_dir>/64_TX2/Linux_for_Tegra_tx2/ directory:
 ```
