@@ -94,6 +94,6 @@ bash ./JetPack-L4T-XX-linux-x64.run
 ![jet6](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack6.png)
 
 * A new terminal will appear. Once the process is completed, reboot the Jetson™
-<center>
-**Your Jetson™ is now ready**
-</center>
+<p align="center">
+<b>Your Jetson™ is now ready</b>
+</p>
