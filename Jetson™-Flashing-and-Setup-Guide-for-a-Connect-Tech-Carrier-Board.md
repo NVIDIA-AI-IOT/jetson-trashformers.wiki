@@ -4,7 +4,7 @@
 NOTE: Ubuntu 16.04 LTS recommended on the host computer
 ```
 * Download the latest version of Nvidia JetPack (Jetson SDK) [here](https://developer.nvidia.com/embedded/jetpack)
-    * If needed, make a Nvidia developer account
+    * If needed, make an Nvidia developer account
 * Move the **JetPack-L4T-XX-linux-x64.run** file into any directory and run
 ```
 bash ./JetPack-L4T-XX-linux-x64.run
@@ -48,9 +48,9 @@ sudo ./install.sh
 
 
 ## Flashing the Jetson™
-* Boot the Jetson™ into recovery mode by holding down the Force Recovery button on the Orbitty board and then pressing either power or reset
-    * You can check the status by typing **lsusb** in terminal and checking for a Nvidia device
-* Flash from the <JetPack_install_dir>/64_TX2/Linux_for_Tegra_tx2/ directory:
+* Boot the Jetson™ into recovery mode by holding down the Force Recovery button on the Orbitty board and then pressing reset
+    * You can check the status by typing **lsusb** in terminal and checking for an Nvidia device
+* Open a terminal from the <JetPack_install_dir>/64_TX2/Linux_for_Tegra_tx2/ directory:
 ```
 sudo ./flash.sh orbitty mmcblk0p1
 ```
@@ -59,7 +59,7 @@ sudo ./flash.sh orbitty mmcblk0p1
 
 
 ## Installing CUDA and Other Dependencies
-* Connect an HDMI display, USB hub, keyboard, and mouse to the Orbitty carrier board.
+* Connect an HDMI display and a keyboard and mouse to the Orbitty carrier board.
 * Boot unto Ubuntu using the following credentials:
 ```
 Username: nvidia
