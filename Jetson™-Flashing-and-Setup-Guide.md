@@ -18,7 +18,9 @@ bash ./JetPack-L4T-XX-linux-x64.run
 * Download the L4T OS and any other packages you want
 ![jet3](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack3.png)
 
-* After download and installation are complete, close JetPack
+* After download and installation of the files are complete, close JetPack
 ```
-Do NOT go onto flash the target Jetson™ at this point
+Do NOT finish flashing the target Jetson™ 
 ```
+* Go this [this link](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/) and download the L4T support package from Connect Tech
+* 
