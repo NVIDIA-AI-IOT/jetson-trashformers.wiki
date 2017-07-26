@@ -12,13 +12,13 @@ bash ./JetPack-L4T-XX-linux-x64.run
 * A window should appear with the JetPack installer
 ![jet1](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack1.png)
 
-* After entering in the admin password, select the Jetson TX2
+* Enter in your admin password, and in the next window, select the Jetson TX2
 ![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
 
-* Download the L4T OS and any other packages you want
+* Select the L4T OS and any other packages you want
 ![jet3](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack3.png)
 
-* After download and installation of the files are complete, close JetPack
+* After the download and installation are complete, close JetPack
 ```
 Do NOT finish flashing the target Jetson™ 
 ```
@@ -47,5 +47,5 @@ sudo ./install.sh
 ```
 sudo ./flash.sh orbitty mmcblk0p1
 ```
-
+(Replacing "orbitty" with whichever Connect Tech carrier board you have)
 * Wait for the process to finish and reboot
