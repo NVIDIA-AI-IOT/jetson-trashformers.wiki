@@ -3,7 +3,7 @@
 ```
 NOTE: Ubuntu 16.04 LTS recommended on the host computer
 ```
-* Download the latest version of Nvidia JetPack (Jetson SDK) [here](https://developer.nvidia.com/embedded/jetpack)
+* Download the latest version of Nvidia JetPack (Jetson™ SDK) [here](https://developer.nvidia.com/embedded/jetpack)
     * If needed, make an Nvidia developer account
 * Move the **JetPack-L4T-XX-linux-x64.run** file into any directory and run
 ```
@@ -17,7 +17,7 @@ bash ./JetPack-L4T-XX-linux-x64.run
 * Select the Jetson™ TX2
 ![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
 
-* Enter in your admin password
+* Enter your admin password
 * Select the L4T OS and any other packages you want
 ![jet3](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack3.png)
 
@@ -83,7 +83,7 @@ bash ./JetPack-L4T-XX-linux-x64.run
 * Select the Jetson™ TX2
 ![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
 
-* Enter in your admin password
+* Enter your admin password
 * In the Component Manager window, make sure "Host-Ubuntu" is "no action"
 * Change "Flash OS Image to Target" to "no action"
    * Only "Install on Target" should be selected
