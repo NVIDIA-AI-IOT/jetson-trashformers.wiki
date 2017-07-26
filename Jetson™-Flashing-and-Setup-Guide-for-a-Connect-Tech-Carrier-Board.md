@@ -5,16 +5,19 @@ NOTE: Ubuntu 16.04 LTS recommended on for host computer
 ```
 * Download the latest version of Nvidia JetPack (Jetson SDK) [here](https://developer.nvidia.com/embedded/jetpack)
     * If needed, make a Nvidia developer account
-* Move the **JetPack-L4T-XX-linux-x64.run** file into any directory and run, replacing the XX with the current version such as 3.1
+* Move the **JetPack-L4T-XX-linux-x64.run** file into any directory and run
 ```
 bash ./JetPack-L4T-XX-linux-x64.run
 ```
+(Replace the XX with the your version such as 3.1)
+
 * A window should appear with the JetPack installer
 ![jet1](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack1.png)
 
-* Enter in your admin password, and in the next window, select the Jetson TX2
+* Select the Jetson™ TX2
 ![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
 
+* Enter in your admin password
 * Select the L4T OS and any other packages you want
 ![jet3](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack3.png)
 
@@ -53,3 +56,42 @@ sudo ./flash.sh orbitty mmcblk0p1
 ```
 (Replacing "orbitty" with whichever Connect Tech carrier board you have)
 * Wait for the process to finish and reboot
+
+
+## Installing CUDA and Other Dependencies
+* Connect an HDMI display, USB hub, keyboard, and mouse to the Orbitty carrier board.
+* Boot unto Ubuntu using the following credentials:
+```
+Username: nvidia
+Password: nvidia
+```
+* Connect the Jetson™ to your network via Ethernet (recommended) or wifi
+* Write down the IP address of the Jetson™
+```
+ifconfig
+```
+* Leave the Jetson™ at this point, do NOT reboot to recovery
+* On the host computer, navigate to the JetPack install directory and launch JetPack
+```
+bash ./JetPack-L4T-XX-linux-x64.run
+```
+(Replace the XX with the your version such as 3.1)
+
+* A window should appear with the JetPack installer
+![jet1](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack1.png)
+
+* Select the Jetson™ TX2
+![jet2](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack2.png)
+
+* Enter in your admin password
+* In the Component Manager window, make sure "Host-Ubuntu" is "no action"
+* Change "Flash OS Image to Target" to "no action"
+   * Only "Install on Target" should be selected
+![jet5](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack5.png)
+
+* Accept License Terms
+* Enter the IP address you found earlier and your Jetson™ credentials
+![jet6](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack6.png)
+
+* A new terminal will appear. Once the process is completed, reboot the Jetson™
+**Your Jetson™ is now ready**
