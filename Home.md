@@ -8,4 +8,4 @@ Here, one can find setup guides for a Trashformer robot and other documentation.
 
 [Jetson Carrier Board Flashing Guide](https://github.com/NVIDIA-Jetson/jetson-trashformers/wiki/Jetson%E2%84%A2-Flashing-and-Setup-Guide-for-a-Connect-Tech-Carrier-Board)
 
-[Reconfiguring the Jetson Kernal to Support USB AMC](https://github.com/NVIDIA-Jetson/jetson-trashformers/wiki/Re-configuring-the-Jetson-TX2-Kernel)
+[Reconfiguring the Jetson Kernel to Support USB AMC](https://github.com/NVIDIA-Jetson/jetson-trashformers/wiki/Re-configuring-the-Jetson-TX2-Kernel)
