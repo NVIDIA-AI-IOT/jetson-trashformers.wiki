@@ -27,46 +27,46 @@
 7. Once the dataset is created, follow the instructions above to create a model. In the ‘Custom Network’ tab, add the [protoxt for two classes](https://raw.githubusercontent.com/NVIDIA/caffe/caffe-0.15/examples/kitti/detectnet_network-2classes.prototxt) and change the dimensions. In the ‘Previous Networks’ tab, select the model created in the previous steps for one class.   
 8. Train the model, then repeat Step 4 to improve it.   
 9. To train for more than two classes, repeat all the steps above, and make the [following changes](https://lesterlo.wordpress.com/2017/05/10/train-multiple-classes-in-detectnet/) to the two class prototxt file. 
-    * In the ‘train_transform’ and ‘val_transform’ layers, add object_class fields to match the number of classes needed.
+* In the ‘train_transform’ and ‘val_transform’ layers, add object_class fields to match the number of classes needed.
 
 ```
 object_class: { src: 1 dst: 0} # cars -> 0
 object_class: { src: 8 dst: 1} # pedestrians -> 1
 ```
 
-    * Change num_output in the convolution parameter to the number of classes (around line 2380).
+* Change num_output in the convolution parameter to the number of classes (around line 2380).
 
 ```
 num_output: 2
 ```
 
-    * In the ‘cluster bboxes’ layer, add the top layer parameter for all classes (around line 2500).
+* In the ‘cluster bboxes’ layer, add the top layer parameter for all classes (around line 2500).
 
 ```
 top: 'bbox-list-class0'
 top: 'bbox-list-class1'
 ```
 
-    * In the ‘cluster bboxes’ layer, change the last parameter of the param_str to the number of classes.
+* In the ‘cluster bboxes’ layer, change the last parameter of the param_str to the number of classes.
 
 ```
 param_str : '1248, 352, 16, 0.6, 3, 0.02, 22, 2'
 ```
 
-    * In the ‘calculate mAP’ layer, add the top layer parameter for all classes (around line 2500).
+* In the ‘calculate mAP’ layer, add the top layer parameter for all classes (around line 2500).
 
 ```
 top: 'bbox-list-label-class0'
 top: 'bbox-list-label-class1'
 ```
 
-    * In the ‘calculate mAP’ layer, change the last parameter of the param_str to the number of classes.
+* In the ‘calculate mAP’ layer, change the last parameter of the param_str to the number of classes.
 
 ```
 param_str : '1248, 352, 16, 2'
 ```
 
-    * Create final output layers for each of the classes being trained. 
+* Create final output layers for each of the classes being trained. 
 ```
 layer {
     type: 'Python'
