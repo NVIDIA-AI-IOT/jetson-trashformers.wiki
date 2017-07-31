@@ -20,6 +20,7 @@
 <p align="center">
   <img src="https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/modelcreate3.png" />
 </p>
+
 4. Once the model is done running, deploy it on the Jetson TX2 following [these instructions](https://github.com/dusty-nv/jetson-inference/#system-setup). The model can be run again based on previous models for improvement. When the model performs well, multiple classes can be added to the dataset.
 
 
