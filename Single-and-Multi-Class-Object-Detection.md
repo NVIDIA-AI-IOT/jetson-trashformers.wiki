@@ -1,6 +1,6 @@
 ### Creating a Single Class Network for Object Detection
-1. Collect images of the item in one class of the neural network and label them as class_name_1. 
-2. Using DIGITS, create a dataset of the images. In the Custom Classes section, add ‘dontcare, class_name_1.’
+1) Collect images of the item in one class of the neural network and label them as class_name_1. 
+2) Using DIGITS, create a dataset of the images. In the Custom Classes section, add ‘dontcare, class_name_1.’
 <p align="center">
   <img src="https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/datacreate1.png" />
 </p>
@@ -10,7 +10,7 @@
   <img src="https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/datacreate2.png" />
 </p>
 
-3. Once the dataset has been successfully created, create a model that uses the dataset to train. Make sure to select the dataset that was made in in the previous dataset. Change ‘Subtract Mean’ to ‘None,’ set ‘Solver Type’ to ‘Adam,’ and change the ‘Base Learning Rate’ to 0.0001. The learning rate and number of training epochs can be altered based on how well the model works or doesn’t work. In the Custom Network tab below, add the [prototxt file](https://github.com/dusty-nv/jetson-inference/blob/master/data/networks/detectnet.prototxt) for one class. In the ‘deploy_data’ layer, ‘train_transform’ layer, ‘val_transform’ layer, ‘cluster bboxes’ layer, and both mAP layers, change the dimensions to the custom dimensions used during dataset creation. If there is a model previously trained that worked well, this model can be trained off of that. If not, add the ‘bvlc_googlenet.caffemodel’ in ‘Pretrained Models’ under the prototxt file. Run the model.
+3) Once the dataset has been successfully created, create a model that uses the dataset to train. Make sure to select the dataset that was made in in the previous dataset. Change ‘Subtract Mean’ to ‘None,’ set ‘Solver Type’ to ‘Adam,’ and change the ‘Base Learning Rate’ to 0.0001. The learning rate and number of training epochs can be altered based on how well the model works or doesn’t work. In the Custom Network tab below, add the [prototxt file](https://github.com/dusty-nv/jetson-inference/blob/master/data/networks/detectnet.prototxt) for one class. In the ‘deploy_data’ layer, ‘train_transform’ layer, ‘val_transform’ layer, ‘cluster bboxes’ layer, and both mAP layers, change the dimensions to the custom dimensions used during dataset creation. If there is a model previously trained that worked well, this model can be trained off of that. If not, add the ‘bvlc_googlenet.caffemodel’ in ‘Pretrained Models’ under the prototxt file. Run the model.
 <p align="center">
   <img src="https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/modelcreate1.png" />
 </p>
@@ -21,12 +21,12 @@
   <img src="https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/modelcreate3.png" />
 </p>
 
-4. Once the model is done running, deploy it on the Jetson TX2 following [these instructions](https://github.com/dusty-nv/jetson-inference/#system-setup). The model can be run again based on previous models for improvement. When the model performs well, multiple classes can be added to the dataset.
-5. Collect images of the item in the second class of the neural network and label them as class_name_2.   
-6. Create a dataset with images of both class_name_1 and class_name_2. In the ‘Custom Classes’ section, add ‘dontcare, class_name_1, class_name_2’ as the class labels. All other settings can follow Step 2 from above.   
-7. Once the dataset is created, follow the instructions above to create a model. In the ‘Custom Network’ tab, add the [protoxt for two classes](https://raw.githubusercontent.com/NVIDIA/caffe/caffe-0.15/examples/kitti/detectnet_network-2classes.prototxt) and change the dimensions. In the ‘Previous Networks’ tab, select the model created in the previous steps for one class.   
-8. Train the model, then repeat Step 4 to improve it.   
-9. To train for more than two classes, repeat all the steps above, and make the [following changes](https://lesterlo.wordpress.com/2017/05/10/train-multiple-classes-in-detectnet/) to the two class prototxt file. 
+4) Once the model is done running, deploy it on the Jetson TX2 following [these instructions](https://github.com/dusty-nv/jetson-inference/#system-setup). The model can be run again based on previous models for improvement. When the model performs well, multiple classes can be added to the dataset.
+5) Collect images of the item in the second class of the neural network and label them as class_name_2.   
+6) Create a dataset with images of both class_name_1 and class_name_2. In the ‘Custom Classes’ section, add ‘dontcare, class_name_1, class_name_2’ as the class labels. All other settings can follow Step 2 from above.   
+7) Once the dataset is created, follow the instructions above to create a model. In the ‘Custom Network’ tab, add the [protoxt for two classes](https://raw.githubusercontent.com/NVIDIA/caffe/caffe-0.15/examples/kitti/detectnet_network-2classes.prototxt) and change the dimensions. In the ‘Previous Networks’ tab, select the model created in the previous steps for one class.   
+8) Train the model, then repeat Step 4 to improve it.   
+9) To train for more than two classes, repeat all the steps above, and make the [following changes](https://lesterlo.wordpress.com/2017/05/10/train-multiple-classes-in-detectnet/) to the two class prototxt file. 
 * In the ‘train_transform’ and ‘val_transform’ layers, add object_class fields to match the number of classes needed.
 
 ```
