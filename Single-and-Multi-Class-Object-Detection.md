@@ -34,39 +34,39 @@ object_class: { src: 1 dst: 0} # cars -> 0
 object_class: { src: 8 dst: 1} # pedestrians -> 1
 ```
 
-* Change num_output in the convolution parameter to the number of classes (around line 2380).
+    * Change num_output in the convolution parameter to the number of classes (around line 2380).
 
 ```
 num_output: 2
 ```
 
-* In the ‘cluster bboxes’ layer, add the top layer parameter for all classes (around line 2500).
+    * In the ‘cluster bboxes’ layer, add the top layer parameter for all classes (around line 2500).
 
 ```
 top: 'bbox-list-class0'
 top: 'bbox-list-class1'
 ```
 
-* In the ‘cluster bboxes’ layer, change the last parameter of the param_str to the number of classes.
+    * In the ‘cluster bboxes’ layer, change the last parameter of the param_str to the number of classes.
 
 ```
 param_str : '1248, 352, 16, 0.6, 3, 0.02, 22, 2'
 ```
 
-* In the ‘calculate mAP’ layer, add the top layer parameter for all classes (around line 2500).
+    * In the ‘calculate mAP’ layer, add the top layer parameter for all classes (around line 2500).
 
 ```
 top: 'bbox-list-label-class0'
 top: 'bbox-list-label-class1'
 ```
 
-* In the ‘calculate mAP’ layer, change the last parameter of the param_str to the number of classes.
+    * In the ‘calculate mAP’ layer, change the last parameter of the param_str to the number of classes.
 
 ```
 param_str : '1248, 352, 16, 2'
 ```
 
-* Create final output layers for each of the classes being trained. 
+    * Create final output layers for each of the classes being trained. 
 ```
 layer {
     type: 'Python'
