@@ -90,10 +90,10 @@ bash ./JetPack-L4T-XX-linux-x64.run
 ![jet5](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack5.png)
 
 * Accept License Terms
-* Enter the IP address you found earlier and your Jetson credentials (default nvidia::nvidia)
+* Enter the IP address you found earlier and your Jetson credentials (default nvidia:nvidia)
 ![jet6](https://github.com/NVIDIA-Jetson/jetson-trashformers/blob/master/images/jetpack6.png)
 
-* A new terminal will appear. Once the process is completed, reboot the Jetson™
+* A new terminal will appear. Once the process is completed, reboot the Jetson
 <p align="center">
 <b>Your Jetson is now ready</b>
 </p>
